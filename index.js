@@ -1,5 +1,3 @@
-// index.js
-
 // Import necessary libraries
 // 'inquirer' is used for interactive command-line prompts (like asking questions)
 // 'chalk' is used for styling the text in the terminal (adding colors)
